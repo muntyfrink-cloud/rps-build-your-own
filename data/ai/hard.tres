@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="AILevels" load_steps=2 format=3 uid="uid://dg6tis7ys8eym"]
+
+[ext_resource type="Script" uid="uid://dig4iqbkt003r" path="res://data/ai.gd" id="1_vmgix"]
+
+[resource]
+script = ExtResource("1_vmgix")
+auto_win_percent = 50.0
+auto_lose_percent = 40.0
+metadata/_custom_type_script = "uid://dig4iqbkt003r"

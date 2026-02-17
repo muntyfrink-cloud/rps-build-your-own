@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://bh1cbrf60jmbu"]
+
+[ext_resource type="Texture2D" uid="uid://bpjrw0ctqel8o" path="res://assets/asesprite/x.png" id="1_xsvx2"]
+
+[node name="X" type="TextureRect"]
+texture = ExtResource("1_xsvx2")

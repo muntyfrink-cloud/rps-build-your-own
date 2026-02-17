@@ -1,0 +1,151 @@
+[gd_scene load_steps=4 format=3 uid="uid://d4lcsmc3mh2lf"]
+
+[ext_resource type="Theme" uid="uid://bx7dy3l5jhcki" path="res://resources/default.tres" id="1_aum10"]
+[ext_resource type="Script" uid="uid://b1hgxidsjfy6j" path="res://scripts/main.gd" id="1_kusfh"]
+[ext_resource type="Script" uid="uid://dp3s7jrkhcq8m" path="res://scripts/drop_area.gd" id="2_kusfh"]
+
+[node name="MainScreen" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+theme = ExtResource("1_aum10")
+script = ExtResource("1_kusfh")
+
+[node name="ColorRect" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(1, 0.43137255, 0.6666667, 0.47058824)
+
+[node name="HBoxContainer" type="HBoxContainer" parent="ColorRect"]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+mouse_filter = 2
+
+[node name="playerside" type="HBoxContainer" parent="ColorRect/HBoxContainer"]
+custom_minimum_size = Vector2(480, 540)
+layout_mode = 2
+mouse_filter = 2
+
+[node name="inqueue" type="Control" parent="ColorRect/HBoxContainer/playerside"]
+custom_minimum_size = Vector2(160, 540)
+layout_mode = 2
+mouse_filter = 2
+
+[node name="playarea" type="ColorRect" parent="ColorRect/HBoxContainer/playerside"]
+custom_minimum_size = Vector2(320, 0)
+layout_mode = 2
+mouse_filter = 2
+
+[node name="ColorRect" type="ColorRect" parent="ColorRect/HBoxContainer/playerside/playarea"]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 20.0
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 1)
+script = ExtResource("2_kusfh")
+
+[node name="enemyside" type="HBoxContainer" parent="ColorRect/HBoxContainer"]
+custom_minimum_size = Vector2(480, 540)
+layout_mode = 2
+
+[node name="playarea" type="ColorRect" parent="ColorRect/HBoxContainer/enemyside"]
+custom_minimum_size = Vector2(320, 0)
+layout_mode = 2
+
+[node name="ColorRect" type="ColorRect" parent="ColorRect/HBoxContainer/enemyside/playarea"]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 20.0
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 1)
+
+[node name="inqueue" type="Control" parent="ColorRect/HBoxContainer/enemyside"]
+custom_minimum_size = Vector2(160, 540)
+layout_mode = 2
+mouse_filter = 2
+
+[node name="score" type="Control" parent="."]
+anchors_preset = 0
+offset_left = 162.0
+offset_right = 809.0
+offset_bottom = 78.0
+
+[node name="HBoxContainer" type="HBoxContainer" parent="score"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="player_score" type="HBoxContainer" parent="score/HBoxContainer"]
+custom_minimum_size = Vector2(323.5, 0)
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="enemy_score" type="HBoxContainer" parent="score/HBoxContainer"]
+custom_minimum_size = Vector2(323.5, 0)
+layout_mode = 2
+theme_override_constants/separation = 10
+alignment = 2
+
+[node name="Control" type="Control" parent="."]
+visible = false
+anchors_preset = 0
+offset_left = 165.0
+offset_top = 476.0
+offset_right = 808.0
+offset_bottom = 537.0
+
+[node name="ColorRect" type="ColorRect" parent="Control"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -1.0
+offset_bottom = 3.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="info" type="Label" parent="Control/ColorRect"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = 8.0
+offset_bottom = 3.0
+grow_horizontal = 2
+grow_vertical = 2
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Camera2D" type="Camera2D" parent="."]
+anchor_mode = 0
