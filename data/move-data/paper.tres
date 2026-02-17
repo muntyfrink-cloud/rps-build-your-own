@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="Move" load_steps=3 format=3 uid="uid://kjljk0nq5mi3"]
+
+[ext_resource type="Script" uid="uid://bos8dq16dnsss" path="res://data/move.gd" id="1_fstrj"]
+[ext_resource type="Texture2D" uid="uid://du5iu3a8d40xw" path="res://assets/asesprite/paper.png" id="2_uqujl"]
+
+[resource]
+script = ExtResource("1_fstrj")
+move_type = 1
+texture = ExtResource("2_uqujl")
+metadata/_custom_type_script = "uid://bos8dq16dnsss"

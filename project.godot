@@ -11,8 +11,26 @@ config_version=5
 [application]
 
 config/name="rps-build"
+run/main_scene="uid://b4m8hjl7wfyxa"
 config/features=PackedStringArray("4.5", "GL Compatibility")
 config/icon="res://icon.svg"
+
+[autoload]
+
+GlobalSettings="*res://autoload/global_settings.gd"
+Warp="*res://addons/warp/src/warp.tscn"
+
+[display]
+
+window/size/viewport_width=960
+window/size/viewport_height=540
+window/size/window_width_override=1920
+window/size/window_height_override=1080
+window/stretch/scale=2.0
+
+[editor_plugins]
+
+enabled=PackedStringArray("res://addons/gut/plugin.cfg", "res://addons/warp/plugin.cfg")
 
 [rendering]
 

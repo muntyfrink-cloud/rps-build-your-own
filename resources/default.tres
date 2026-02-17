@@ -1,0 +1,8 @@
+[gd_resource type="Theme" load_steps=2 format=3 uid="uid://bx7dy3l5jhcki"]
+
+[ext_resource type="FontFile" uid="uid://cg20ddupjsjbd" path="res://assets/fonts/monogram.ttf" id="1_i71n2"]
+
+[resource]
+default_font = ExtResource("1_i71n2")
+default_font_size = 32
+Label/colors/font_color = Color(1, 1, 1, 1)
